@@ -21,7 +21,7 @@ public class Sequence {
 			}
 		}
 		long endA = System.currentTimeMillis();
-		System.out.println("  Array行遍历结果:" + sum1 + ", 耗时：" + (endA - startA)
+		System.out.println("outer-inner遍历结果:" + sum1 + ", 耗时：" + (endA - startA)
 				+ "ms");
 	 
 		long startB = System.currentTimeMillis();
@@ -32,7 +32,7 @@ public class Sequence {
 			}
 		}
 		long endB = System.currentTimeMillis();
-		System.out.println("  Array列遍历结果:" + sum2 + ", 耗时：" + (endB - startB)
+		System.out.println("inner-outer遍历结果:" + sum2 + ", 耗时：" + (endB - startB)
 				+ "ms");
 	}
 
