@@ -4,11 +4,14 @@ target/
 !**/src/main/**/target/
 !**/src/test/**/target/
 
+#移除此rocksdb工程的的数据文件
+/dbfile.rdb/
+
 ### STS ###
 .apt_generated
-.classpath
+#.classpath
 .factorypath
-.project
+#.project
 .settings
 .springBeans
 .sts4-cache
